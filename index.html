@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subdomain Takeover - Security PoC</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080d16;
+    color: #e5e7eb;
+    font-family: Consolas, monospace;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.container {
+    width: 100%;
+    max-width: 850px;
+    border: 1px solid #26354a;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #101927;
+    box-shadow: 0 0 45px rgba(0,255,170,.08);
+}
+
+.header {
+    padding: 25px;
+    background: #142235;
+    border-bottom: 1px solid #26354a;
+}
+
+.logo {
+    color: #00ffa3;
+    font-size: 14px;
+    letter-spacing: 3px;
+}
+
+.header h1 {
+    margin-top: 15px;
+    font-size: 28px;
+}
+
+.header p {
+    color: #94a3b8;
+    margin-top: 8px;
+}
+
+.content {
+    padding: 30px;
+}
+
+.status {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 6px;
+    color: #fbbf24;
+    background: #3b2d12;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.section {
+    margin-bottom: 25px;
+}
+
+.section h2 {
+    font-size: 15px;
+    color: #00ffa3;
+    margin-bottom: 12px;
+}
+
+.info {
+    background: #080f1b;
+    padding: 17px;
+    border-radius: 8px;
+    border: 1px solid #26354a;
+    line-height: 1.9;
+    color: #cbd5e1;
+    overflow-wrap: anywhere;
+}
+
+.highlight {
+    color: #00ffa3;
+}
+
+.warning {
+    border-left: 3px solid #fbbf24;
+    background: #201d17;
+    padding: 16px;
+    color: #fcd34d;
+    line-height: 1.7;
+    font-size: 13px;
+}
+
+.footer {
+    padding: 20px 30px;
+    background: #0b1320;
+    color: #64748b;
+    font-size: 12px;
+    text-align: center;
+    border-top: 1px solid #26354a;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <div class="logo">SECURITY RESEARCH / PoC</div>
+        <h1>Subdomain Takeover</h1>
+        <p>Responsible Disclosure Demonstration</p>
+    </div>
+
+    <div class="content">
+
+        <div class="status">
+            ● DEMONSTRATION ONLY
+        </div>
+
+        <div class="section">
+            <h2>[01] SECURITY FINDING</h2>
+            <div class="info">
+                Vulnerability:
+                <span class="highlight">Subdomain Takeover</span><br>
+
+                Researcher:
+                <span class="highlight">Security Researcher</span><br>
+
+                Category:
+                Subdomain Security<br>
+
+                Purpose:
+                Responsible Disclosure
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>[02] PROOF OF CONCEPT</h2>
+            <div class="info">
+                <span class="highlight">
+                    &gt; Security validation demonstration
+                </span><br><br>
+
+                This page is a visual demonstration
+                prepared for security research documentation.
+
+                <br><br>
+
+                No unauthorized access or modification
+                of third-party infrastructure is performed.
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>[03] SECURITY IMPACT</h2>
+            <div class="info">
+                Potential risks may include:
+
+                <br>
+                - Unauthorized content hosting<br>
+                - Phishing opportunities<br>
+                - Brand impersonation<br>
+                - Trust abuse
+            </div>
+        </div>
+
+        <div class="warning">
+            NOTICE: This page is a demonstration template.
+            It does not establish that a subdomain takeover
+            vulnerability exists.
+        </div>
+
+    </div>
+
+    <div class="footer">
+        SECURITY RESEARCH • ETHICAL HACKING • RESPONSIBLE DISCLOSURE
+    </div>
+
+</div>
+
+</body>
+</html>
